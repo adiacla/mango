@@ -39,7 +39,7 @@ st.write("""
          """
          )
 
-file = st.file_uploader("", type=["jpg", "png"])
+file = st.file_uploader("hojas.png", type=["jpg", "png"])
 
 def import_and_predict(image_data, model):
     size = (224, 224)    
